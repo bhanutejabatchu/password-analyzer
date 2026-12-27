@@ -27,6 +27,11 @@ cd password-analyzer
 pip install -r requirements.txt
 ```
 
+## Project Structure
+
+- `password_checker.py`: command-line password assessment and breach lookup.
+- `requirements.txt`: Python dependencies.
+
 ## Usage
 
 ```bash
